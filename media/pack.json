@@ -1,0 +1,746 @@
+[
+  {
+    "path": "board-1/layers/b-cu.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 91393
+  },
+  {
+    "path": "board-1/layers/b-mask.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 539
+  },
+  {
+    "path": "board-1/layers/b-silkscreen.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 182
+  },
+  {
+    "path": "board-1/layers/drill.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 24703
+  },
+  {
+    "path": "board-1/layers/edge-cuts.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 184
+  },
+  {
+    "path": "board-1/layers/f-cu.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 104966
+  },
+  {
+    "path": "board-1/layers/f-mask.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 539
+  },
+  {
+    "path": "board-1/layers/f-silkscreen.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 8247
+  },
+  {
+    "path": "board-1/layers/in1-cu.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 37886
+  },
+  {
+    "path": "board-1/layers/in2-cu.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 52463
+  },
+  {
+    "path": "board-1/layers/in3-cu.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 52461
+  },
+  {
+    "path": "board-1/layers/in4-cu.svg",
+    "width": 104,
+    "height": 68,
+    "bytes": 37886
+  },
+  {
+    "path": "board-1/top-b-cu.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 185260
+  },
+  {
+    "path": "board-1/top-b-mask.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 5380
+  },
+  {
+    "path": "board-1/top-b-silkscreen.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 5830
+  },
+  {
+    "path": "board-1/top-drill.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 43512
+  },
+  {
+    "path": "board-1/top-edge-cuts.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 5906
+  },
+  {
+    "path": "board-1/top-f-cu.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 186104
+  },
+  {
+    "path": "board-1/top-f-mask.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 5380
+  },
+  {
+    "path": "board-1/top-f-silkscreen.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 28396
+  },
+  {
+    "path": "board-1/top-in1-cu.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 48836
+  },
+  {
+    "path": "board-1/top-in2-cu.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 138612
+  },
+  {
+    "path": "board-1/top-in3-cu.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 140570
+  },
+  {
+    "path": "board-1/top-in4-cu.webp",
+    "width": 1600,
+    "height": 1046,
+    "bytes": 48836
+  },
+  {
+    "path": "figure.webp",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 79336
+  },
+  {
+    "path": "hero-approved-reference.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 79458
+  },
+  {
+    "path": "hero-backdrop-mobile.webp",
+    "width": 1170,
+    "height": 2532,
+    "bytes": 83906
+  },
+  {
+    "path": "hero-backdrop.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 85608
+  },
+  {
+    "path": "hero-fog.webp",
+    "width": 1774,
+    "height": 887,
+    "bytes": 245488
+  },
+  {
+    "path": "hero-foreground-ring.webp",
+    "width": 1774,
+    "height": 887,
+    "bytes": 235572
+  },
+  {
+    "path": "hero-particles.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 280414
+  },
+  {
+    "path": "hero-person-floor-pass.webp",
+    "width": 2400,
+    "height": 1350,
+    "bytes": 11762
+  },
+  {
+    "path": "hero-person-reflection.webp",
+    "width": 2400,
+    "height": 1350,
+    "bytes": 9438
+  },
+  {
+    "path": "hero-person-shadow.webp",
+    "width": 2400,
+    "height": 1350,
+    "bytes": 11318
+  },
+  {
+    "path": "hero-poster-glow-pass.webp",
+    "width": 2400,
+    "height": 1350,
+    "bytes": 70188
+  },
+  {
+    "path": "hero-poster-mobile.webp",
+    "width": 1170,
+    "height": 2532,
+    "bytes": 87188
+  },
+  {
+    "path": "hero-poster.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 86430
+  },
+  {
+    "path": "industry/integrated-electromechanical-system.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 208828
+  },
+  {
+    "path": "industry/pcb-manufacturing-line.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 165726
+  },
+  {
+    "path": "industry/robotic-pcb-assembly.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 142988
+  },
+  {
+    "path": "industry/semiconductor-die-wirebond.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 261096
+  },
+  {
+    "path": "industry/semiconductor-die.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 287902
+  },
+  {
+    "path": "render-board-assembled.webp",
+    "width": 2400,
+    "height": 1350,
+    "bytes": 141114
+  },
+  {
+    "path": "render-enclosure.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 211702
+  },
+  {
+    "path": "render-exploded.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 162662
+  },
+  {
+    "path": "render-macro-1.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 215136
+  },
+  {
+    "path": "render-macro-2.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 150832
+  },
+  {
+    "path": "render-macro-3.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 172868
+  },
+  {
+    "path": "render-macro-4.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 179802
+  },
+  {
+    "path": "transition-cad.webp",
+    "width": 2400,
+    "height": 1350,
+    "bytes": 109080
+  },
+  {
+    "path": "transition-physical.webp",
+    "width": 2400,
+    "height": 1350,
+    "bytes": 106842
+  },
+  {
+    "path": "turntable-preview.jpg",
+    "width": 1440,
+    "height": 810,
+    "bytes": 117548
+  },
+  {
+    "path": "turntable/board-1-000.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16216
+  },
+  {
+    "path": "turntable/board-1-005.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15900
+  },
+  {
+    "path": "turntable/board-1-010.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16022
+  },
+  {
+    "path": "turntable/board-1-015.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16376
+  },
+  {
+    "path": "turntable/board-1-020.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16158
+  },
+  {
+    "path": "turntable/board-1-025.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15240
+  },
+  {
+    "path": "turntable/board-1-030.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14472
+  },
+  {
+    "path": "turntable/board-1-035.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 10034
+  },
+  {
+    "path": "turntable/board-1-040.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14160
+  },
+  {
+    "path": "turntable/board-1-045.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14632
+  },
+  {
+    "path": "turntable/board-1-050.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15518
+  },
+  {
+    "path": "turntable/board-1-055.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15550
+  },
+  {
+    "path": "turntable/board-1-060.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15700
+  },
+  {
+    "path": "turntable/board-1-065.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15666
+  },
+  {
+    "path": "turntable/board-1-070.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15446
+  },
+  {
+    "path": "turntable/board-1-075.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15682
+  },
+  {
+    "path": "turntable/board-1-080.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16032
+  },
+  {
+    "path": "turntable/board-1-085.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16040
+  },
+  {
+    "path": "turntable/board-1-090.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15804
+  },
+  {
+    "path": "turntable/board-1-095.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15508
+  },
+  {
+    "path": "turntable/board-1-100.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15816
+  },
+  {
+    "path": "turntable/board-1-105.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15896
+  },
+  {
+    "path": "turntable/board-1-110.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15146
+  },
+  {
+    "path": "turntable/board-1-115.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14008
+  },
+  {
+    "path": "turntable/board-1-120.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 12794
+  },
+  {
+    "path": "turntable/board-1-125.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 8892
+  },
+  {
+    "path": "turntable/board-1-130.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 12452
+  },
+  {
+    "path": "turntable/board-1-135.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 13248
+  },
+  {
+    "path": "turntable/board-1-140.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14098
+  },
+  {
+    "path": "turntable/board-1-145.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14142
+  },
+  {
+    "path": "turntable/board-1-150.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14948
+  },
+  {
+    "path": "turntable/board-1-155.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15098
+  },
+  {
+    "path": "turntable/board-1-160.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15368
+  },
+  {
+    "path": "turntable/board-1-165.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15554
+  },
+  {
+    "path": "turntable/board-1-170.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15758
+  },
+  {
+    "path": "turntable/board-1-175.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15450
+  },
+  {
+    "path": "turntable/board-1-180.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15250
+  },
+  {
+    "path": "turntable/board-1-185.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14756
+  },
+  {
+    "path": "turntable/board-1-190.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15088
+  },
+  {
+    "path": "turntable/board-1-195.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15268
+  },
+  {
+    "path": "turntable/board-1-200.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14814
+  },
+  {
+    "path": "turntable/board-1-205.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 13974
+  },
+  {
+    "path": "turntable/board-1-210.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 13256
+  },
+  {
+    "path": "turntable/board-1-215.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 9402
+  },
+  {
+    "path": "turntable/board-1-220.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 13474
+  },
+  {
+    "path": "turntable/board-1-225.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14180
+  },
+  {
+    "path": "turntable/board-1-230.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14932
+  },
+  {
+    "path": "turntable/board-1-235.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15462
+  },
+  {
+    "path": "turntable/board-1-240.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16286
+  },
+  {
+    "path": "turntable/board-1-245.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16118
+  },
+  {
+    "path": "turntable/board-1-250.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16126
+  },
+  {
+    "path": "turntable/board-1-255.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16022
+  },
+  {
+    "path": "turntable/board-1-260.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16256
+  },
+  {
+    "path": "turntable/board-1-265.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16002
+  },
+  {
+    "path": "turntable/board-1-270.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15504
+  },
+  {
+    "path": "turntable/board-1-275.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14898
+  },
+  {
+    "path": "turntable/board-1-280.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14572
+  },
+  {
+    "path": "turntable/board-1-285.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14642
+  },
+  {
+    "path": "turntable/board-1-290.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14134
+  },
+  {
+    "path": "turntable/board-1-295.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 13070
+  },
+  {
+    "path": "turntable/board-1-300.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 12316
+  },
+  {
+    "path": "turntable/board-1-305.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 8884
+  },
+  {
+    "path": "turntable/board-1-310.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 12566
+  },
+  {
+    "path": "turntable/board-1-315.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 13330
+  },
+  {
+    "path": "turntable/board-1-320.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 13832
+  },
+  {
+    "path": "turntable/board-1-325.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 14590
+  },
+  {
+    "path": "turntable/board-1-330.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15268
+  },
+  {
+    "path": "turntable/board-1-335.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15318
+  },
+  {
+    "path": "turntable/board-1-340.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15572
+  },
+  {
+    "path": "turntable/board-1-345.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 15874
+  },
+  {
+    "path": "turntable/board-1-350.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16142
+  },
+  {
+    "path": "turntable/board-1-355.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 16092
+  }
+]

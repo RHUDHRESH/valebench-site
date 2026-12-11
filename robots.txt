@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rhudhresh.github.io/valebench-site/sitemap.xml

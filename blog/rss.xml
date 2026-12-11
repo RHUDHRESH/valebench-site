@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>ValeBench blog</title>
+  <link>https://rhudhresh.github.io/valebench-site/blog</link>
+  <description>Short, true write-ups about how ValeBench is built. Every claim points at a file in the repo.</description>
+  <language>en-GB</language>
+  <atom:link href="https://rhudhresh.github.io/valebench-site/blog/rss.xml" rel="self" type="application/rss+xml" />
+
+</channel>
+</rss>
